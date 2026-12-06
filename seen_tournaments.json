@@ -1409,6 +1409,14 @@
     "finished": true,
     "joined_teams": []
   },
+  "0LtsnLRv": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
+  },
   "0LvQAV4D": {
     "finished": true,
     "joined_teams": []
@@ -2912,6 +2920,14 @@
   "0irRaaQ2": {
     "finished": true,
     "joined_teams": []
+  },
+  "0isYiE1f": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
   },
   "0iuBFFWh": {
     "finished": true,
@@ -17350,6 +17366,14 @@
   "4LTzsaas": {
     "finished": true,
     "joined_teams": []
+  },
+  "4LXeQO8K": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
   },
   "4LdapAZu": {
     "finished": true,
@@ -33306,6 +33330,14 @@
   "8IRo1vh6": {
     "finished": true,
     "joined_teams": []
+  },
+  "8ISsVbQg": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
   },
   "8ITY7OM2": {
     "finished": true,
@@ -50748,6 +50780,14 @@
     "finished": true,
     "joined_teams": []
   },
+  "CUQUSMMq": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
+  },
   "CUTHeRbE": {
     "finished": true,
     "joined_teams": []
@@ -54658,6 +54698,15 @@
   "DUBL7cNN": {
     "finished": true,
     "joined_teams": []
+  },
+  "DUCPErJ4": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonteams",
+      "darkonultra"
+    ]
   },
   "DUDlTkrp": {
     "finished": true,
@@ -68782,6 +68831,14 @@
   "H427JiHJ": {
     "finished": true,
     "joined_teams": []
+  },
+  "H43W8lvP": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
   },
   "H48D0f1s": {
     "finished": true,
@@ -83143,6 +83200,14 @@
   "KWLn5IAJ": {
     "finished": true,
     "joined_teams": []
+  },
+  "KWOD092j": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
   },
   "KWQWqptS": {
     "finished": true,
@@ -125531,6 +125596,14 @@
       "darkonvariants"
     ]
   },
+  "UzGftLA6": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
+  },
   "UzIBs2Az": {
     "finished": true,
     "joined_teams": []
@@ -138000,9 +138073,12 @@
     "joined_teams": []
   },
   "Y53pC8OO": {
+    "final_synced_v2": true,
     "finished": false,
     "joined_teams": [
-      "darkonswiss-dos"
+      "darkonswiss-dos",
+      "darkonteams",
+      "darkonultra"
     ]
   },
   "Y57jprl9": {
@@ -143790,6 +143866,15 @@
     "finished": true,
     "joined_teams": []
   },
+  "ZV4OznbS": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonteams",
+      "darkonultra"
+    ]
+  },
   "ZV9pF7sh": {
     "finished": true,
     "joined_teams": []
@@ -148022,6 +148107,14 @@
   "aVqTWiy2": {
     "finished": true,
     "joined_teams": []
+  },
+  "aVrMpUk6": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
   },
   "aVwXfHWJ": {
     "finished": true,
@@ -175942,6 +176035,13 @@
     "finished": true,
     "joined_teams": []
   },
+  "hONpX8ZG": {
+    "finished": false,
+    "joined_teams": [
+      "darkonrapid",
+      "darkonswiss-dos"
+    ]
+  },
   "hOO7BZ4u": {
     "finished": true,
     "joined_teams": []
@@ -179297,6 +179397,15 @@
   "iB251QoO": {
     "finished": true,
     "joined_teams": []
+  },
+  "iB270IX5": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonteams",
+      "darkonultra"
+    ]
   },
   "iBBKgwv3": {
     "finished": true,
@@ -203085,6 +203194,17 @@
     "finished": true,
     "joined_teams": []
   },
+  "o8yq51dA": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonblitz-dob",
+      "darkonbullt",
+      "darkonrapid",
+      "darkonswiss-dos",
+      "darkonteams"
+    ]
+  },
   "o914mKAh": {
     "finished": true,
     "joined_teams": []
@@ -209415,6 +209535,14 @@
   "peHeeOST": {
     "finished": true,
     "joined_teams": []
+  },
+  "peNMNcBT": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
   },
   "peNz0uIr": {
     "finished": true,
@@ -227004,6 +227132,14 @@
     "finished": true,
     "joined_teams": []
   },
+  "twpeR60H": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
+  },
   "twxNyiEr": {
     "finished": true,
     "joined_teams": []
@@ -242499,6 +242635,14 @@
   "xmziPf6O": {
     "finished": true,
     "joined_teams": []
+  },
+  "xn50KAsk": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonvariants"
+    ]
   },
   "xn5LnFqY": {
     "finished": true,
