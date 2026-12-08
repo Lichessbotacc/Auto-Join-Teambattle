@@ -106,6 +106,8 @@ CREATOR_TEAMS = {
     "Sanna13": ["DarkOnRapid", "DarkOnClassical"],
     "JulioBueno2030": ["DarkOnBlitz-dob", "DarkOnBullt"],
     "DestineCrow444": ["DarkOnBlitz-dob", "DarkOnBullt"],
+    "Nevpopad": ["darkonblitz-dob", "german11", "darkonswiss-dos", "darkonteams"],
+    "Piratesboy": ["darkonblitz-dob", "german11", "darkonswiss-dos", "darkonteams"],
 }
 
 # Mapping: Team-ID -> erforderliche Geschwindigkeits-Kategorie (basierend auf
