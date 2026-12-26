@@ -2890,6 +2890,13 @@
     "finished": true,
     "joined_teams": []
   },
+  "0fa2IwLE": {
+    "finished": false,
+    "joined_teams": [
+      "darkonrapid",
+      "darkonswiss-dos"
+    ]
+  },
   "0finz2e0": {
     "finished": true,
     "joined_teams": []
@@ -116002,6 +116009,15 @@
     "finished": true,
     "joined_teams": []
   },
+  "QjL4M6N3": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonteams",
+      "darkonultra"
+    ]
+  },
   "QjRIA4D2": {
     "finished": true,
     "joined_teams": []
@@ -158495,6 +158511,13 @@
       "darkonrapid",
       "darkonswiss-dos",
       "darkonteams"
+    ]
+  },
+  "aXa8bGGD": {
+    "finished": false,
+    "joined_teams": [
+      "darkonrapid",
+      "darkonswiss-dos"
     ]
   },
   "aXhc5MpA": {
