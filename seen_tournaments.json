@@ -36496,7 +36496,7 @@
   },
   "8STbKiCh": {
     "final_synced_v2": true,
-    "finished": false,
+    "finished": true,
     "joined_teams": [
       "darkonbullt",
       "darkonswiss-dos",
@@ -99329,6 +99329,15 @@
   "Mqi76uTI": {
     "finished": true,
     "joined_teams": []
+  },
+  "MqlIldCr": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonswiss-dos",
+      "darkonteams",
+      "darkonultra"
+    ]
   },
   "Mqn3Ae25": {
     "finished": true,
