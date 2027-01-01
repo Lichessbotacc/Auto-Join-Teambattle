@@ -34833,6 +34833,19 @@
     "finished": true,
     "joined_teams": []
   },
+  "81eMsGdt": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonblitz-dob",
+      "darkonclassical",
+      "darkonleagues",
+      "darkonrapid",
+      "darkonswiss-dos",
+      "darkonteams",
+      "german11"
+    ]
+  },
   "81k501iY": {
     "final_synced_v2": true,
     "finished": false,
@@ -64444,6 +64457,19 @@
   "EkHYWa3k": {
     "finished": true,
     "joined_teams": []
+  },
+  "EkIffHPM": {
+    "final_synced_v2": true,
+    "finished": false,
+    "joined_teams": [
+      "darkonblitz-dob",
+      "darkonclassical",
+      "darkonleagues",
+      "darkonrapid",
+      "darkonswiss-dos",
+      "darkonteams",
+      "german11"
+    ]
   },
   "EkJPkqSd": {
     "finished": true,
@@ -157205,7 +157231,7 @@
     "joined_teams": []
   },
   "_last_checked": {
-    "jeffforever": "2026-12-31T03:56:48.494714+00:00"
+    "jeffforever": "2027-01-01T07:42:23.337251+00:00"
   },
   "a0A98W2O": {
     "final_synced_v2": true,
